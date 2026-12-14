@@ -2,7 +2,7 @@
 
 A Python-based simulator for high-resolution non-contact atomic force microscopy (NC-AFM) with a CO-functionalized tip.
 
-![Simulated NC-AFM image of hexabenzocoronene](example simulation.png)
+![Simulated NC-AFM image of hexabenzocoronene](example%20simulation.png)
 
 ## Overview
 
@@ -14,7 +14,7 @@ The simulator is intended for researchers and students interested in scanning pr
 
 ## Physical model
 
-![Flexible probe particle model](model%20tip%20afm.png)
+![Flexible probe particle model](AFM%20diagram.png)
 
 The simulator incorporates:
 
